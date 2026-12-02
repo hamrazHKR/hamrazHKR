@@ -11,6 +11,12 @@
   <img src="https://img.shields.io/badge/NASCON'24-Web%20Dev%20Winner-00ff9c?style=for-the-badge&labelColor=0d1117" />
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hamrazahmed&label=VISITORS&color=ff2d2d&style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/github/followers/HamrazAhmed?label=FOLLOWERS&style=for-the-badge&color=ff2d2d&labelColor=0d1117" />
+  <img src="https://img.shields.io/github/stars/HamrazAhmed?label=STARS&style=for-the-badge&color=ff2d2d&labelColor=0d1117" />
+</p>
+
 ```text
  _   _ ____  ____  _  _   ____  ____ _  _
 | |_| |  _ \| _ \ | /_\ |_  / | |_  | || |
@@ -89,44 +95,70 @@ PORT      STATE  SERVICE        VERSION
 
 ### `[03]` OPERATIONS
 
-#### 🛡️ CyberFence | AI-based Network Anomaly Detection
-`Rust (Tauri)` `React` `PostgreSQL` `Docker` `AWS EKS` `Blockchain`
-
-```text
-[+] CNN behavioral engine for real-time anomaly and zero-day detection
-[+] Private blockchain ledger: immutable, tamper-proof security logs
-[+] Hybrid architecture: AI detection layer + blockchain verification layer
-[+] Trained and validated against live attacks launched from Kali Linux
-```
-
-#### 🏠 RentIt | Secure Rental Marketplace
-`MongoDB` `Express` `React` `Node.js` `JWT`
-
-```text
-[+] RBAC for renters, hosts and admins across 8 rental categories
-[+] Overlap-safe bookings + idempotency keys against replayed requests
-[+] HMAC-SHA256 signed payment webhooks, validated file uploads
-```
-
-#### 🛒 NexusMarket | Multi-Vendor E-Commerce
-`TypeScript` `React (Vite)` `Node.js` `MongoDB` `Redis`
-
-```text
-[+] Refresh-token JWT auth, input validation, Redis rate limiting
-[+] Checkout hardened against overselling under concurrent orders
-[+] Prices stored as integers: no rounding bugs, no money glitches
-```
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🛡️ CyberFence</h4>
+      <sub><b>AI Network Anomaly Detection</b><br>Final Year Project</sub>
+      <br><br>
+      <code>Rust (Tauri)</code> <code>React</code> <code>PostgreSQL</code> <code>Docker</code> <code>AWS EKS</code>
+      <br><br>
+      ▸ CNN engine for real-time and zero-day threat detection<br>
+      ▸ Private blockchain ledger for tamper-proof audit logs<br>
+      ▸ Validated against live attacks from Kali Linux
+    </td>
+    <td width="33%" valign="top">
+      <h4>🏠 RentIt</h4>
+      <sub><b>Secure Rental Marketplace</b><br>MERN | 8 categories</sub>
+      <br><br>
+      <code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code> <code>JWT</code>
+      <br><br>
+      ▸ RBAC for renters, hosts and admins<br>
+      ▸ Overlap-safe bookings with idempotency keys<br>
+      ▸ HMAC-SHA256 signed payment webhooks
+    </td>
+    <td width="33%" valign="top">
+      <h4>🛒 NexusMarket</h4>
+      <sub><b>Multi-Vendor E-Commerce</b><br>TypeScript | Redis</sub>
+      <br><br>
+      <code>React (Vite)</code> <code>Node.js</code> <code>MongoDB</code> <code>Redis</code> <code>JWT</code>
+      <br><br>
+      ▸ Refresh-token auth and Redis rate limiting<br>
+      ▸ Overselling prevented under concurrent orders<br>
+      ▸ Integer pricing, no rounding bugs
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### `[04]` FIELD EXPERIENCE
 
-```text
-2026-05 -> now      QuantumsTech            Penetration Tester & Security Engineer (Freelance)
-2026-02 -> 2026-04  Base Talent & Base HR   Pentest of two production AI-driven SaaS platforms
-2024-08 -> 2025-08  QuantumsTech            Full Stack Developer (MERN, REST APIs, auth, DBs)
-2024-07 -> 2024-09  Headstarter AI          Software Engineering Fellowship
-```
+<table>
+  <tr>
+    <td width="22%"><img src="https://img.shields.io/badge/MAY%202026%20--%20NOW-ff2d2d?style=flat-square&labelColor=0d1117" /></td>
+    <td><b>Penetration Tester & Security Engineer</b> @ QuantumsTech <i>(Freelance)</i><br>
+    ▸ Testing client web apps for SQLi, XSS, CSRF and other OWASP Top 10 flaws with Burp Suite and Nmap<br>
+    ▸ Documenting findings and recommending practical fixes, prioritised through threat modeling</td>
+  </tr>
+  <tr>
+    <td><img src="https://img.shields.io/badge/FEB%20--%20APR%202026-ff2d2d?style=flat-square&labelColor=0d1117" /></td>
+    <td><b>Penetration Tester & Security Engineer</b> @ Base Talent & Base HR<br>
+    ▸ Pentested two production AI-driven SaaS platforms<br>
+    ▸ Designed secure architecture against web-level attacks, applied defense-in-depth</td>
+  </tr>
+  <tr>
+    <td><img src="https://img.shields.io/badge/AUG%202024%20--%20AUG%202025-555?style=flat-square&labelColor=0d1117" /></td>
+    <td><b>Full Stack Developer</b> @ QuantumsTech <i>(Part-time)</i><br>
+    ▸ Built MERN apps with REST APIs, authentication and database management<br>
+    ▸ Worked on requirements, system design and feature delivery across multiple clients</td>
+  </tr>
+  <tr>
+    <td><img src="https://img.shields.io/badge/JUL%20--%20SEP%202024-555?style=flat-square&labelColor=0d1117" /></td>
+    <td><b>Software Engineering Fellow</b> @ Headstarter AI<br>
+    ▸ Intensive fellowship building real-world AI-powered applications in fast-paced teams</td>
+  </tr>
+</table>
 
 ---
 
